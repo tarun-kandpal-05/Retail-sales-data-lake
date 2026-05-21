@@ -1,0 +1,4 @@
+raw_retail_data.csv
+data_lake/
+exports/
+.ipynb_checkpoints/
